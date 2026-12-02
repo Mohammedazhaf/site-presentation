@@ -1,0 +1,295 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gestion d’équipe : pointage, congés et messages pour toutes les équipes</title>
+<meta name="description" content="Vos employés pointent depuis leur téléphone, vous suivez les heures en direct. Congés, absences, messages et rapports au même endroit, pour les restaurants, commerces, hôtels, salons, cabinets, chantiers et entrepôts.">
+<meta name="theme-color" content="#2A2825">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Aller au contenu</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Retour en haut de la page"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="19" cy="21" r="12" class="m-ring"/><path d="M19 14.2v7.2l4.7 2.9" class="m-hand"/><circle cx="31.5" cy="8.6" r="4.4" class="m-dot"/></svg><span data-site="product">Gestion d’équipe</span></a>
+    <nav aria-label="Principal">
+      <ul>
+        <li><a href="#employes">Employés</a></li>
+        <li><a href="#responsables">Responsables</a></li>
+        <li><a href="#rapports">Rapports</a></li>
+        <li><a href="#metiers">Métiers</a></li>
+        <li><a href="#confiance">Confiance</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-accent" href="#contact">Demander une démo</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ========== Accueil : la démo qui prend les couleurs du métier ========== -->
+<section class="hero" id="demo" aria-labelledby="h-hero">
+  <div class="hero-bg" aria-hidden="true"><i class="disc d1"></i><i class="disc d2"></i></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1 id="h-hero"><span class="a">Vos équipes pointent.</span> <span class="b">Vous gardez la main.</span></h1>
+      <p class="lead">Le pointage sur téléphone, les congés, les messages et les heures du mois, au même endroit. Pour toutes les entreprises qui comptent des heures.</p>
+    </div>
+
+    <div class="stage" role="group" aria-label="Démonstration : un employé pointe, le responsable le voit aussitôt">
+      <div class="fit s-board" data-ar="480/500">
+        <div class="ui board" aria-hidden="true">
+          <div class="b-side">
+            <span class="b-logo"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="1" y="1" width="62" height="62" rx="17" class="lg-bg"/><circle cx="32" cy="32" r="22.5" class="lg-ring"/><text x="32" y="38.6" text-anchor="middle" class="lt">BP</text><circle cx="49.5" cy="14.5" r="4.4" class="lg-dot"/></svg></span>
+            <span class="b-nav on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/></svg></span><span class="b-nav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="m8.5 12.5 2.5 2.5 4.5-5"/></svg></span><span class="b-nav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/></svg></span><span class="b-nav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1z"/></svg></span><span class="b-nav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"/></svg></span><span class="b-nav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.3c2.2.6 3.5 2.5 3.5 5.7"/></svg></span>
+          </div>
+          <div class="b-main">
+            <div class="b-ph"><b>Bonjour Claire</b><span id="b-sub">Aujourd’hui · 11:49</span></div>
+            <div class="b-stats">
+              <div class="b-stat"><b id="b-in">3</b><span>En service</span></div>
+              <div class="b-stat"><b>2</b><span>À vérifier</span></div>
+              <div class="b-stat"><b>1</b><span>Congés à traiter</span></div>
+            </div>
+            <div class="b-card">
+              <div class="b-ch"><b>Équipe aujourd’hui</b><span id="b-time">11:49</span></div>
+              <div class="b-rows" id="b-rows"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fit s-phone" data-ar="408/840">
+        <div class="ui pframe">
+          <div class="pscreen">
+            <div class="p-bar"><span class="p-logo"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><rect x="1" y="1" width="62" height="62" rx="17" class="lg-bg"/><circle cx="32" cy="32" r="22.5" class="lg-ring"/><text x="32" y="38.6" text-anchor="middle" class="lt">BP</text><circle cx="49.5" cy="14.5" r="4.4" class="lg-dot"/></svg></span><div><b id="p-org">Brasserie du Port</b><small>Gestion d’équipe</small></div><span class="p-burger"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></span></div>
+            <div class="p-body">
+              <div class="p-greet"><h2>Bonjour Léa</h2><p id="p-date">Aujourd’hui</p></div>
+              <div class="p-hero" id="p-hero">
+                <div class="p-svc"><span class="p-ic" id="p-ic"></span><span id="p-svc">Service du midi détecté</span><span class="chip ok" id="p-chip" hidden>En service</span></div>
+                <div class="p-clock" id="p-clock">11:49</div>
+                <div class="p-sub" id="p-sub">Heure actuelle · vous pouvez pointer votre arrivée</div>
+              </div>
+              <button type="button" class="p-punch pulse" id="punch" aria-describedby="live"><span id="punch-l">Pointer mon arrivée</span></button>
+              <p class="p-hint" id="p-hint" hidden>À utiliser en fin de service</p>
+              <div class="p-day" id="p-day">Hier</div>
+              <div class="p-item" id="p-item"></div>
+              <div class="p-forgot"><div><b>Oubli de pointage ?</b><small>Déclarer une heure ou un service</small></div><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 6 6 6-6 6"/></svg></div>
+            </div>
+            <div class="p-tabs" aria-hidden="true"><span class="on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Pointage</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>Historique</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/></svg>Congés</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1z"/></svg>Messages</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.2 3.6-7 8-7s8 2.8 8 7"/></svg>Compte</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="s-toast" id="toast" aria-hidden="true"><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></i><div><b id="t-title">Léa Fontaine a pointé</b><small id="t-sub">11:49 · Service du midi</small></div></div>
+      <p class="mgr-mini" id="mgr-mini" aria-hidden="true"><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.3c2.2.6 3.5 2.5 3.5 5.7"/></svg></i><span id="mm-text">Vu par le responsable : 3 personnes en service.</span></p>
+      <p class="sr" id="live" role="status" aria-live="polite"></p>
+    </div>
+
+    <div class="chooser">
+      <p class="ch-label" id="ch-label">Choisissez votre activité : l’application prend vos couleurs.</p>
+      <div class="picks" role="radiogroup" aria-labelledby="ch-label"><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="restauration" style="--pc:#A93D38;--po:#ffffff"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17.5h18"/><path d="M5 17.5a7 7 0 0 1 14 0"/><path d="M12 10.5V8.5"/><path d="M10.5 8.5h3"/><path d="M2.5 20.5h19"/></svg></span><span class="pl">Restauration</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="commerce" style="--pc:#F4B73F;--po:#134E3A"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8.5h14l-1.1 11.5H6.1z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span><span class="pl">Commerce</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="hotellerie" style="--pc:#D9B25F;--po:#1B2B50"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7.5" cy="12" r="3.8"/><path d="M11.3 12H21"/><path d="M17 12v3.2"/><path d="M20 12v2.2"/></svg></span><span class="pl">Hôtellerie</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="beaute" style="--pc:#F28AA0;--po:#3D2145"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6.5" cy="17.5" r="2.6"/><circle cx="17.5" cy="17.5" r="2.6"/><path d="M8.3 15.6 18.4 3.8"/><path d="M15.7 15.6 5.6 3.8"/></svg></span><span class="pl">Beauté</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="sante" style="--pc:#56C7B2;--po:#0C3C4C"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 7.8v8.4"/><path d="M7.8 12h8.4"/></svg></span><span class="pl">Santé</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="chantier" style="--pc:#F6BD16;--po:#262B30"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 16a7.5 7.5 0 0 1 15 0"/><path d="M3 16h18v3H3z"/><path d="M12 8.5V5"/><path d="M10 8.9v7M14 8.9v7"/></svg></span><span class="pl">Chantier</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="industrie" style="--pc:#FF7B54;--po:#2A2D63"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4"/><path d="M12 11v10"/></svg></span><span class="pl">Industrie</span></button><button type="button" class="pick" role="radio" aria-checked="false" tabindex="-1" data-k="services" style="--pc:#C2E04F;--po:#33261F"><span class="pd"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7.5" width="18" height="12" rx="2.2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3 13h18"/></svg></span><span class="pl">Services</span></button></div>
+      <p class="sector-line" id="sector-line" aria-live="polite"></p>
+      <p class="cta"><a class="btn btn-accent btn-lg" href="#contact">Demander une démonstration</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Pour qui ========== -->
+<section class="statement" aria-label="Pour qui">
+  <div class="wrap"><p><a href="#demo" class="sw" data-k="restauration" style="--pc:#A93D38;--po:#ffffff">Restaurants</a>, <a href="#demo" class="sw" data-k="commerce" style="--pc:#F4B73F;--po:#134E3A">boutiques</a>, <a href="#demo" class="sw" data-k="hotellerie" style="--pc:#D9B25F;--po:#1B2B50">hôtels</a>, <a href="#demo" class="sw" data-k="beaute" style="--pc:#F28AA0;--po:#3D2145">salons</a>, <a href="#demo" class="sw" data-k="sante" style="--pc:#56C7B2;--po:#0C3C4C">cabinets</a>, <a href="#demo" class="sw" data-k="chantier" style="--pc:#F6BD16;--po:#262B30">chantiers</a>, <a href="#demo" class="sw" data-k="industrie" style="--pc:#FF7B54;--po:#2A2D63">entrepôts</a>, <a href="#demo" class="sw" data-k="services" style="--pc:#C2E04F;--po:#33261F">agences</a> : partout où une équipe a des horaires à suivre.</p></div>
+</section>
+
+<!-- ========== Employés ========== -->
+<section class="sec employes" id="employes" aria-labelledby="h-emp">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="h-emp">Pointer prend deux secondes.</h2>
+      <p class="lead">L’employé ouvre l’application dans le navigateur de son téléphone et touche un bouton. Rien à installer, rien à calculer : le service est reconnu d’après l’heure.</p>
+    </header>
+    <div class="phones4">
+      <figure>
+        <div class="phone"><img src="img/m-punch-in.webp" width="620" height="1342" alt="Écran de pointage : « Service du matin détecté », 08:02, bouton « Pointer mon arrivée »." loading="lazy"></div>
+        <figcaption><h3>Pointer</h3><p>Arrivée et départ en un toucher. L’heure enregistrée est celle du serveur, pas celle du téléphone.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="img/m-manual.webp" width="620" height="1342" alt="Formulaire « Déclarer un oubli » : service, date, heures, motif obligatoire, avertissement « Jamais validé automatiquement »." loading="lazy"></div>
+        <figcaption><h3>Déclarer un oubli</h3><p>Une heure manquante ? L’employé la déclare avec un motif. Le responsable la contrôle : jamais de validation automatique.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="img/m-history.webp" width="620" height="1342" alt="Écran « Mes heures » : total de la semaine, services, correction signalée par le responsable." loading="lazy"></div>
+        <figcaption><h3>Voir ses heures</h3><p>Jour, semaine ou mois, avec les corrections du responsable bien visibles.</p></figcaption>
+      </figure>
+      <figure>
+        <div class="phone"><img src="img/m-leaves.webp" width="620" height="1342" alt="Écran « Congés & Absences » : demandes de l’employé et réponses du responsable." loading="lazy"></div>
+        <figcaption><h3>Demander un congé</h3><p>Congés et absences depuis le téléphone, justificatif à l’appui. La réponse arrive dans l’application et par e-mail.</p></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Responsables ========== -->
+<section class="sec dark resp" id="responsables" aria-labelledby="h-resp">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="h-resp">Toute l’équipe d’un coup d’œil.</h2>
+      <p class="lead">Qui est en service et depuis quand, qui n’a pas encore pointé, quelles demandes attendent une réponse : le tableau de bord répond avant que vous ne posiez la question.</p>
+    </header>
+    <figure class="win big"><img src="img/d-dashboard.webp" width="1700" height="1062" alt="Tableau de bord du responsable : six compteurs, équipe du jour avec les personnes en service, heures de la semaine par service." loading="lazy"></figure>
+
+    <div class="feat" id="feat">
+      <div class="feat-tabs" role="tablist" aria-label="Fonctions du responsable">
+        <button type="button" role="tab" id="ft-review" aria-selected="true" aria-controls="fp-review" tabindex="0">Pointages à vérifier</button>
+        <button type="button" role="tab" id="ft-leaves" aria-selected="false" aria-controls="fp-leaves" tabindex="-1">Congés et absences</button>
+        <button type="button" role="tab" id="ft-messages" aria-selected="false" aria-controls="fp-messages" tabindex="-1">Messages</button>
+      </div>
+      <div class="fps">
+      <div class="fp" id="fp-review" role="tabpanel" aria-labelledby="ft-review">
+        <div class="fp-text"><h3>Vous validez ce qui sort de l’ordinaire.</h3><p>Chaque saisie manuelle arrive ici avec son motif. Validez d’un geste, ou modifiez une heure : la correction demande un motif, l’ancienne valeur est conservée et l’employé voit le changement.</p></div>
+        <figure class="win"><img src="img/c-review.webp" width="1500" height="902" alt="Pointages à vérifier : liste des saisies avec boutons « Valider » et « Modifier », fenêtre de correction avec l’ancienne et la nouvelle valeur et le motif." loading="lazy"></figure>
+      </div>
+      <div class="fp" id="fp-leaves" role="tabpanel" aria-labelledby="ft-leaves">
+        <div class="fp-text"><h3>Vous décidez, tout est conservé.</h3><p>Les demandes arrivent avec leur motif et leur justificatif. Acceptez ou refusez avec une remarque : la réponse est enregistrée et l’employé la reçoit par e-mail.</p></div>
+        <figure class="win"><img src="img/c-leaves.webp" width="1500" height="902" alt="Congés et absences : tableau des demandes avec motif, justificatif, statut et boutons « Accepter » et « Refuser »." loading="lazy"></figure>
+      </div>
+      <div class="fp" id="fp-messages" role="tabpanel" aria-labelledby="ft-messages">
+        <div class="fp-text"><h3>Écrivez à la bonne personne.</h3><p>À toute l’équipe, aux responsables ou à une seule personne. Avant d’envoyer, vous voyez qui est en service ; après, qui a lu.</p></div>
+        <figure class="win"><img src="img/c-messages.webp" width="1500" height="1071" alt="Messagerie : conversation avec toute l’équipe, accusés de lecture, choix des destinataires selon qui est en service." loading="lazy"></figure>
+      </div>
+      </div>
+    </div>
+
+    <div class="also">
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.7a3.5 3.5 0 0 1 0 6.6M18 14.3c2.2.6 3.5 2.5 3.5 5.7"/></svg></i><h3>Équipe</h3><p>Invitez un employé par e-mail : son lien est personnel et ne sert qu’une fois. Renvoyez-le en un clic.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="4.5" width="18" height="16" rx="2.5"/><path d="M8 2.5v4M16 2.5v4M3 10h18"/></svg></i><h3>Calendrier</h3><p>Jours d’ouverture et jours fériés, à titre indicatif : ils n’empêchent jamais un pointage.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></i><h3>Réglages</h3><p>Les plages horaires des deux services, l’arrêt automatique en cas d’oubli, les notifications par e-mail.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Rapports ========== -->
+<section class="sec rapports" id="rapports" aria-labelledby="h-rap">
+  <div class="wrap rap-grid">
+    <div class="rap-text">
+      <h2 id="h-rap">Fin de mois : les heures, prêtes à envoyer.</h2>
+      <p class="lead">Choisissez la période et le type de rapport (heures, congés, absences ou rapport général), puis téléchargez-le.</p>
+      <ul class="formats">
+        <li class="f-pdf"><b>PDF</b><span>Mis en page, avec le nom et le logo de l’entreprise, la période et le nom de la personne qui l’a établi.</span></li>
+        <li class="f-xls"><b>Excel</b><span>Les mêmes chiffres dans un tableur, pour vos propres calculs.</span></li>
+        <li class="f-csv"><b>CSV</b><span>Les heures en décimal, à importer dans un autre outil.</span></li>
+      </ul>
+      <p class="note">L’application fournit les heures, pas les bulletins de paie.</p>
+    </div>
+    <div class="rap-vis">
+      <figure class="win"><img src="img/c-reports.webp" width="1500" height="1120" alt="Écran Rapports : période, type de rapport, boutons PDF, Excel et CSV, heures par employé." loading="lazy"></figure>
+      <div class="sheet s1"><img src="img/pdf-general.webp" width="980" height="1386" alt="Rapport général au format PDF : totaux, heures par employé, congés, absences." loading="lazy"></div>
+      <div class="sheet s2"><img src="img/pdf-hours.webp" width="980" height="1386" alt="Rapport des heures du mois au format PDF." loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Métiers ========== -->
+<section class="sec metiers" id="metiers" aria-labelledby="h-met">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="h-met">Un seul outil, tous les métiers.</h2>
+      <p class="lead">Logo, couleurs, adresse web : l’application prend l’identité de votre entreprise, sur l’ordinateur, sur le téléphone et jusque dans les e-mails envoyés à l’équipe.</p>
+    </header>
+    <div class="wall"><button type="button" class="tile w2" data-k="restauration" style="--b:#2A2825;--a:#A93D38;--o:#ffffff" aria-label="Voir la démonstration pour : Restauration"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17.5h18"/><path d="M5 17.5a7 7 0 0 1 14 0"/><path d="M12 10.5V8.5"/><path d="M10.5 8.5h3"/><path d="M2.5 20.5h19"/></svg></span><b class="tl">Restauration</b><span class="tt">Midi, soir, et le service qui passe minuit.</span></button><button type="button" class="tile" data-k="commerce" style="--b:#134E3A;--a:#F4B73F;--o:#134E3A" aria-label="Voir la démonstration pour : Commerce"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8.5h14l-1.1 11.5H6.1z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg></span><b class="tl">Commerce</b><span class="tt">Ouverture, fermeture, <span class="nb">week-ends</span> : les heures de chaque vendeur.</span></button><button type="button" class="tile" data-k="hotellerie" style="--b:#1B2B50;--a:#D9B25F;--o:#1B2B50" aria-label="Voir la démonstration pour : Hôtellerie"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="7.5" cy="12" r="3.8"/><path d="M11.3 12H21"/><path d="M17 12v3.2"/><path d="M20 12v2.2"/></svg></span><b class="tl">Hôtellerie</b><span class="tt">Réception, étages, <span class="nb">petit-déjeuner</span> : une seule équipe à suivre.</span></button><button type="button" class="tile" data-k="beaute" style="--b:#3D2145;--a:#F28AA0;--o:#3D2145" aria-label="Voir la démonstration pour : Beauté &amp; bien-être"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="6.5" cy="17.5" r="2.6"/><circle cx="17.5" cy="17.5" r="2.6"/><path d="M8.3 15.6 18.4 3.8"/><path d="M15.7 15.6 5.6 3.8"/></svg></span><b class="tl">Beauté &amp; <span class="nb">bien-être</span></b><span class="tt">Salons, instituts, spas : congés et absences sans papier.</span></button><button type="button" class="tile" data-k="sante" style="--b:#0C3C4C;--a:#56C7B2;--o:#0C3C4C" aria-label="Voir la démonstration pour : Santé &amp; cabinets"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><path d="M12 7.8v8.4"/><path d="M7.8 12h8.4"/></svg></span><b class="tl">Santé &amp; cabinets</b><span class="tt">Cabinets, cliniques, laboratoires : heures et justificatifs au même endroit.</span></button><button type="button" class="tile w2" data-k="chantier" style="--b:#262B30;--a:#F6BD16;--o:#262B30" aria-label="Voir la démonstration pour : Chantier &amp; artisanat"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4.5 16a7.5 7.5 0 0 1 15 0"/><path d="M3 16h18v3H3z"/><path d="M12 8.5V5"/><path d="M10 8.9v7M14 8.9v7"/></svg></span><b class="tl">Chantier &amp; artisanat</b><span class="tt">Des équipes sur le terrain qui pointent depuis leur téléphone.</span></button><button type="button" class="tile w2" data-k="industrie" style="--b:#2A2D63;--a:#FF7B54;--o:#2A2D63" aria-label="Voir la démonstration pour : Industrie &amp; logistique"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 7v10l8 4 8-4V7z"/><path d="M4 7l8 4 8-4"/><path d="M12 11v10"/></svg></span><b class="tl">Industrie &amp; logistique</b><span class="tt">Équipes du matin et de l’<span class="nb">après-midi</span> : des heures séparées, un seul total.</span></button><button type="button" class="tile w2" data-k="services" style="--b:#33261F;--a:#C2E04F;--o:#33261F" aria-label="Voir la démonstration pour : Services &amp; bureaux"><span class="td" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="7.5" width="18" height="12" rx="2.2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3 13h18"/></svg></span><b class="tl">Services &amp; bureaux</b><span class="tt">Agences, associations, nettoyage : un seul tableau pour toutes les équipes.</span></button></div>
+    <div class="trio-id">
+      <figure class="win"><img src="img/d-id-beaute.webp" width="1700" height="1062" alt="Tableau de bord aux couleurs d’un salon : prune et rose." loading="lazy"></figure>
+      <figure class="win"><img src="img/d-id-commerce.webp" width="1700" height="1062" alt="Tableau de bord aux couleurs d’une boutique : vert profond et ambre." loading="lazy"></figure>
+      <figure class="win"><img src="img/d-id-sante.webp" width="1700" height="1062" alt="Tableau de bord aux couleurs d’un cabinet : bleu pétrole et menthe." loading="lazy"></figure>
+    </div>
+    <p class="cap">Trois entreprises fictives, le même outil.</p>
+  </div>
+</section>
+
+<!-- ========== Confiance ========== -->
+<section class="sec dark conf" id="confiance" aria-labelledby="h-conf">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="h-conf">Des règles qui protègent vos équipes et vos chiffres.</h2>
+    </header>
+    <div class="conf-grid">
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></i><h3>L’heure vient du serveur.</h3><p>Chaque pointage est horodaté par le serveur, à l’heure de Paris, et non par le téléphone de l’employé.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 5 6v5c0 4.5 3 8 7 10 4-2 7-5.5 7-10V6z"/><path d="m9 12 2.2 2.2L15 10"/></svg></i><h3>Jamais de validation automatique.</h3><p>Une saisie manuelle exige un motif et passe « À vérifier ». Seul le responsable la valide.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2.5 20h19z"/><path d="M12 10v5M12 17.8h.01"/></svg></i><h3>Un oubli ne fausse pas vos heures.</h3><p>À l’heure limite, un service resté ouvert est clôturé automatiquement, puis signalé au responsable.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></i><h3>Les corrections sont visibles.</h3><p>Quand le responsable modifie une heure, l’employé le voit dans « Mes heures », avec l’ancienne et la nouvelle valeur.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg></i><h3>Chaque entreprise ne voit que ses données.</h3><p>Un compte ne peut ni lire ni modifier les données d’une autre entreprise.</p></div>
+      <div><i><svg class="i" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></i><h3>Des liens d’activation à usage unique.</h3><p>Le lien d’invitation est personnel, limité dans le temps et ne fonctionne qu’une seule fois.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Mise en route ========== -->
+<section class="sec start" id="demarrer" aria-labelledby="h-start">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="h-start">Prêt en trois étapes.</h2>
+    </header>
+    <ol class="steps">
+      <li><h3>Nous créons votre espace</h3><p>Nom, logo, couleurs et adresse web : l’espace prend l’identité de votre entreprise, avec son premier responsable.</p></li>
+      <li><h3>Vous invitez l’équipe</h3><p>Le responsable saisit les prénoms et les adresses e-mail. Chaque employé reçoit un lien personnel pour choisir son mot de passe.</p></li>
+      <li><h3>Tout le monde pointe</h3><p>Depuis son téléphone, dès le premier jour. Les heures s’enregistrent dans le bon service ; vous les retrouvez en fin de mois.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== Questions ========== -->
+<section class="sec faq" id="questions" aria-labelledby="h-faq">
+  <div class="wrap faq-grid">
+    <h2 id="h-faq">Questions fréquentes</h2>
+    <div>
+      <details><summary>Faut-il installer quelque chose ?</summary><p>Non. L’application s’ouvre dans le navigateur du téléphone ou de l’ordinateur, à l’adresse de votre entreprise.</p></details>
+      <details><summary>Est-ce adapté à mon activité ?</summary><p>Si vos équipes ont des horaires à suivre, oui : restaurants, commerces, hôtels, salons, cabinets, chantiers, entrepôts, agences. L’application suit jusqu’à deux services par jour (par exemple le matin et l’après-midi), dont vous réglez les plages horaires.</p></details>
+      <details><summary>Mes employés ont-ils besoin d’une adresse e-mail ?</summary><p>Oui : l’invitation et le choix du mot de passe passent par un lien envoyé par e-mail. Chaque employé a son propre compte.</p></details>
+      <details><summary>Que se passe-t-il si un employé oublie de pointer ?</summary><p>Il déclare l’heure ou le service entier à la main, avec un motif. La saisie passe « À vérifier » et le responsable la valide ou la modifie. Un départ oublié est clôturé à l’heure limite, puis signalé.</p></details>
+      <details><summary>Mon équipe termine après minuit : à quelle journée sont rattachées les heures ?</summary><p>Au soir de la veille. Passé minuit, le service reste sur la journée où il a commencé : une seule ligne, sans calcul à refaire.</p></details>
+      <details><summary>Qui peut voir mes heures ?</summary><p>L’employé voit les siennes. Le responsable de l’entreprise voit celles de l’équipe. Aucune autre entreprise n’y a accès.</p></details>
+      <details><summary>Comment récupérer les heures pour la paie ?</summary><p>Dans Rapports : choisissez la période et téléchargez les heures par employé en PDF, Excel ou CSV. L’application fournit les heures, pas les bulletins de paie.</p></details>
+      <details><summary>Mes données sont-elles protégées ?</summary><p>Chaque entreprise est cloisonnée : ses données ne sont visibles que par son équipe. L’hébergement et les modalités de protection des données sont précisés avant toute mise en service.</p></details>
+      <details><summary>Combien cela coûte-t-il ?</summary><p>Les conditions sont présentées lors d’une démonstration.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ========== Contact ========== -->
+<section class="sec contact" id="contact" aria-labelledby="h-contact">
+  <div class="wrap contact-grid">
+    <div>
+      <h2 id="h-contact">Voyons votre activité.</h2>
+      <p class="lead">Une démonstration avec vos propres horaires, vos couleurs et vos équipes.</p>
+      <div class="coords" id="coords">
+        <p class="none" id="coords-none">Demandez la démonstration à la personne qui vous a transmis cette page.</p>
+      </div>
+    </div>
+    <div class="prep">
+      <h3>À préparer pour la démonstration</h3>
+      <ul>
+        <li>Le nombre d’employés et de responsables.</li>
+        <li>Vos horaires de travail : un ou deux services par jour.</li>
+        <li>Le logo et les couleurs de votre entreprise.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <a class="brand" href="#top"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="19" cy="21" r="12" class="m-ring"/><path d="M19 14.2v7.2l4.7 2.9" class="m-hand"/><circle cx="31.5" cy="8.6" r="4.4" class="m-dot"/></svg><span data-site="product">Gestion d’équipe</span></a>
+    <p>Pointage, congés et messages pour toutes les équipes. Écrans et rapports montrés : entreprises fictives, données de démonstration.</p>
+  </div>
+</footer>
+
+<script type="application/json" id="sectors-data">{"sectors":[{"k":"restauration","label":"Restauration","org":"Brasserie du Port","sub":"Centre-ville","letters":"BP","base":"#2A2825","accent":"#A93D38","on_accent":"#ffffff","soft":"#f3e4e3","ink":"#A93D38","shifts":["Midi","Soir"],"t":"11:49","t2":"15:12","y":["Soir","18:35","01:10","6h35"],"line":"Le service du soir qui finit après minuit reste sur la bonne journée.","si":0},{"k":"commerce","label":"Commerce","org":"Boutique Aurore","sub":"Centre commercial","letters":"BA","base":"#134E3A","accent":"#F4B73F","on_accent":"#134E3A","soft":"#fdf5e4","ink":"#745b28","shifts":["Matin","Après-midi"],"t":"08:52","t2":"13:04","y":["Après-midi","13:31","19:02","5h31"],"line":"Ouverture, fermeture, week-ends : chaque heure arrive sur la bonne ligne, sans tableur.","si":0},{"k":"hotellerie","label":"Hôtellerie","org":"Hôtel des Arcades","sub":"Front de mer","letters":"HA","base":"#1B2B50","accent":"#D9B25F","on_accent":"#1B2B50","soft":"#faf4e9","ink":"#695936","shifts":["Matin","Soir"],"t":"17:58","t2":"23:41","y":["Matin","06:58","11:30","4h32"],"line":"Réception, étages, petit-déjeuner : une seule équipe à suivre, de jour comme de soir.","si":1},{"k":"beaute","label":"Beauté & bien-être","org":"Salon Éclat","sub":"Rue du Port","letters":"SE","base":"#3D2145","accent":"#F28AA0","on_accent":"#3D2145","soft":"#fdeff2","ink":"#744851","shifts":["Matin","Après-midi"],"t":"08:57","t2":"12:31","y":["Après-midi","13:58","19:20","5h22"],"line":"Congés et absences se demandent depuis le téléphone, sans papier.","si":0},{"k":"sante","label":"Santé & cabinets","org":"Cabinet Lumière","sub":"Pôle santé","letters":"CL","base":"#0C3C4C","accent":"#56C7B2","on_accent":"#0C3C4C","soft":"#e7f7f4","ink":"#326259","shifts":["Matin","Après-midi"],"t":"07:56","t2":"12:14","y":["Après-midi","13:02","17:48","4h46"],"line":"Heures, absences et justificatifs au même endroit, avec un historique.","si":0},{"k":"chantier","label":"Chantier & artisanat","org":"Bâti Nord","sub":"Équipe de terrain","letters":"BN","base":"#262B30","accent":"#F6BD16","on_accent":"#262B30","soft":"#fef6de","ink":"#755d17","shifts":["Matin","Après-midi"],"t":"06:52","t2":"12:03","y":["Après-midi","13:01","17:06","4h05"],"line":"Sur le chantier, chacun pointe depuis son téléphone. Vous voyez qui est arrivé.","si":0},{"k":"industrie","label":"Industrie & logistique","org":"Logistique Delta","sub":"Entrepôt nord","letters":"LD","base":"#2A2D63","accent":"#FF7B54","on_accent":"#2A2D63","soft":"#ffede7","ink":"#794231","shifts":["Matin","Après-midi"],"t":"13:58","t2":"21:04","y":["Matin","05:57","13:02","7h05"],"line":"Équipes du matin et de l’après-midi : les heures de chacune restent séparées.","si":1},{"k":"services","label":"Services & bureaux","org":"Services Horizon","sub":"Agence centrale","letters":"SH","base":"#33261F","accent":"#C2E04F","on_accent":"#33261F","soft":"#f6fbe6","ink":"#5f6c2f","shifts":["Matin","Après-midi"],"t":"07:03","t2":"11:34","y":["Après-midi","13:04","17:41","4h37"],"line":"Des horaires décalés ? Chaque pointage est horodaté par le serveur, pas par le téléphone.","si":0}],"icons":{"sun":"<circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2.5v2M12 19.5v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2.5 12h2M19.5 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4\"/>","sunset":"<path d=\"M3 18h18M7 18a5 5 0 0 1 10 0M12 7.5V10M5.2 11.2l1.5 1.5M18.8 11.2l-1.5 1.5\"/>","moon":"<path d=\"M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z\"/>","tick":"<path d=\"m5 12.5 4.5 4.5L19 7.5\"/>"}}</script>
+<script src="site-config.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
