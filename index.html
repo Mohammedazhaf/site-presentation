@@ -18,8 +18,9 @@
     <a class="brand" href="#top" aria-label="Retour en haut de la page"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="19" cy="21" r="12" class="m-ring"/><path d="M19 14.2v7.2l4.7 2.9" class="m-hand"/><circle cx="31.5" cy="8.6" r="4.4" class="m-dot"/></svg><span data-site="product">Gestion d’équipe</span></a>
     <nav aria-label="Principal">
       <ul>
+        <li><a href="#modules">Modules</a></li>
         <li><a href="#employes">Employés</a></li>
-        <li><a href="#conges">Congés</a></li>
+        <li><a href="#conges">Congés <span class="nv2">V2</span></a></li>
         <li><a href="#responsables">Responsables</a></li>
         <li><a href="#rapports">Rapports</a></li>
         <li><a href="#metiers">Métiers</a></li>
@@ -105,6 +106,40 @@
   <div class="wrap"><p><a href="#demo" class="sw" data-k="restauration" style="--pc:#A93D38;--po:#ffffff">Restaurants</a>, <a href="#demo" class="sw" data-k="commerce" style="--pc:#F4B73F;--po:#134E3A">boutiques</a>, <a href="#demo" class="sw" data-k="hotellerie" style="--pc:#D9B25F;--po:#1B2B50">hôtels</a>, <a href="#demo" class="sw" data-k="beaute" style="--pc:#F28AA0;--po:#3D2145">salons</a>, <a href="#demo" class="sw" data-k="sante" style="--pc:#56C7B2;--po:#0C3C4C">cabinets</a>, <a href="#demo" class="sw" data-k="chantier" style="--pc:#F6BD16;--po:#262B30">chantiers</a>, <a href="#demo" class="sw" data-k="industrie" style="--pc:#FF7B54;--po:#2A2D63">entrepôts</a>, <a href="#demo" class="sw" data-k="services" style="--pc:#C2E04F;--po:#33261F">agences</a> : partout où une équipe a des horaires à suivre.</p></div>
 </section>
 
+<!-- ========== Deux modules : V1 pointage, V2 congés ========== -->
+<section class="mods" id="modules" aria-labelledby="h-mod">
+  <div class="wrap">
+    <h2 id="h-mod">Commencez par le pointage. Ajoutez les congés quand vous voulez.</h2>
+    <p class="lead">Deux modules, un seul outil. Chacun s’active entreprise par entreprise.</p>
+    <div class="mod-grid">
+      <article class="mod mod-1">
+        <span class="vbadge b1">V1</span>
+        <h3>Le pointage</h3>
+        <ul>
+          <li>L’employé pointe depuis son téléphone</li>
+          <li>Oubli ? Il déclare l’heure, avec un motif</li>
+          <li>Le responsable valide ou corrige</li>
+          <li>Équipe du jour en direct, heures du mois en PDF, Excel et CSV</li>
+        </ul>
+        <div class="phone"><img src="img/m-punch-in.webp" width="620" height="1342" alt="Module pointage : bouton « Pointer mon arrivée » sur téléphone." loading="lazy"></div>
+      </article>
+      <div class="mod-plus" aria-hidden="true">+</div>
+      <article class="mod mod-2">
+        <span class="vbadge b2">V2 · en plus</span>
+        <h3>Les congés et absences</h3>
+        <ul>
+          <li>L’employé demande un congé ou signale une absence</li>
+          <li>Le responsable accepte ou refuse, avec une remarque</li>
+          <li>La réponse arrive dans l’application et par e-mail</li>
+          <li>Congés et absences dans les rapports</li>
+        </ul>
+        <div class="phone"><img src="img/m-leaves.webp" width="620" height="1342" alt="Module congés et absences : demandes et réponses sur téléphone." loading="lazy"></div>
+      </article>
+    </div>
+    <p class="mod-note">Vous pouvez démarrer avec le pointage seul. Le module congés se branche plus tard, sans rien perdre.</p>
+  </div>
+</section>
+
 <!-- ========== Employés ========== -->
 <section class="sec employes" id="employes" aria-labelledby="h-emp">
   <div class="wrap">
@@ -137,6 +172,7 @@
 <section class="sec conges" id="conges" aria-labelledby="h-cg">
   <div class="wrap cg-grid">
     <div class="cg-text">
+      <span class="vbadge b2">V2 · en plus</span>
       <h2 id="h-cg">Congés et absences, sans papier ni SMS.</h2>
       <p class="lead">L’employé fait sa demande depuis son téléphone. Le responsable décide, et la réponse reste enregistrée.</p>
       <ul class="cg-list">
@@ -145,7 +181,7 @@
         <li><h3>Réponse et historique</h3><p>La décision apparaît dans l’application, avec la remarque du responsable, et part aussi par e-mail.</p></li>
         <li><h3>Dans les rapports</h3><p>Les jours de congé et les absences figurent dans le rapport général, en PDF, Excel ou CSV.</p></li>
       </ul>
-      <p class="note">Module activable entreprise par entreprise.</p>
+      <p class="note">En plus du pointage. Module activable entreprise par entreprise.</p>
     </div>
     <div class="cg-vis">
       <div class="phone"><img src="img/m-leaves.webp" width="620" height="1342" alt="Écran « Congés &amp; Absences » sur téléphone : boutons « Demander un congé » et « Signaler une absence », liste des demandes avec leur statut et la remarque du responsable." loading="lazy"></div>
@@ -267,7 +303,7 @@
   <div class="wrap">
     <div class="plaq-card">
       <div>
-        <h2 id="h-plaq">Toutes les fonctions en 9 pages.</h2>
+        <h2 id="h-plaq">Toutes les fonctions en 11 pages.</h2>
         <p>La plaquette présente chaque écran : pointage, congés et absences, messages, rapports. À lire sur l’écran ou à imprimer.</p>
       </div>
       <a class="btn btn-accent btn-lg" href="Plaquette-Gestion-d-equipe.pdf" target="_blank" rel="noopener">Ouvrir la plaquette (PDF, 3 Mo)</a>
@@ -302,7 +338,7 @@
       <div class="coords" id="coords">
         <p class="none" id="coords-none">Demandez la démonstration à la personne qui vous a transmis cette page.</p>
       </div>
-      <p class="pdf-line"><a href="Plaquette-Gestion-d-equipe.pdf" target="_blank" rel="noopener">Voir la plaquette complète (PDF, 9 pages)</a></p>
+      <p class="pdf-line"><a href="Plaquette-Gestion-d-equipe.pdf" target="_blank" rel="noopener">Voir la plaquette complète (PDF, 11 pages)</a></p>
     </div>
     <div class="prep">
       <h3>À préparer pour la démonstration</h3>
